@@ -1,0 +1,10 @@
+torch==2.7.1
+torchvision==0.22.1
+compressai==1.2.8
+pytorch-msssim==1.0.0
+Pillow==12.3.0
+numpy==1.26.4
+# DCAE teacher imports
+einops==0.8.2
+timm==1.0.32
+matplotlib==3.10.9
